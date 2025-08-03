@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*, *::before, *::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+--Red: hsl(0, 78%, 62%);
+--Cyan: hsl(180, 62%, 55%);
+--Orange: hsl(34, 97%, 64%);
+--Blue: hsl(212, 86%, 64%);
+
+/*Neutral*/
+
+--Grey-500: hsl(234, 12%, 34%);
+--Grey-400: hsl(212, 6%, 44%);
+--White: hsl(0, 0%, 100%);
+}
+
+body{
+    background-color: var(--White);
+    font-family: 'Poppins';
+    font-size: 15px;
+    min-height: 100vh;  
+}
+img{
+    display: block;
+    margin-left: 15em;
+    margin-top: 2rem;
+}
+.title-container{
+    text-align: center;
+    margin-top: 6em;
+    margin-bottom: 4rem
+}
+.title-container h1{
+    color: var(--Grey-500);
+    font-weight: 600;
+    font-size: 36px;
+    margin-bottom: .5rem;
+}
+.first-title{
+    font-size: 36px;
+    color: var(--Grey-500);
+    font-weight: 200;
+    padding-top: .2em;
+}
+.title-description{
+    color: var(--Grey-500);
+    font-weight: 400;
+}
+.card-container{
+    background-color: white;
+    font-family: 'Poppins';
+    margin-inline: auto;
+    max-width: 1100px;
+}
+.layout-grid{
+    display: flex;
+    gap: 2rem;
+}
+.layout-grid > *{
+    flex: 1;
+}
+.col{
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+}
+.supervisor-card{
+    box-shadow: 0px 4px 8px 0 rgba(0, 0, 0, 0.2);
+    border-top: 4px var(--Cyan) solid;
+    border-radius: .4rem;
+    padding-left: 2rem;   
+}
+.builder-card{
+    box-shadow: 0px 4px 8px 0 rgba(0, 0, 0, 0.2);
+    border-top: 4px var(--Red) solid;
+    border-radius: .4rem;
+    padding-left: 2rem;   
+}
+.karma-card{
+    box-shadow: 0px 4px 8px 0 rgba(0, 0, 0, 0.2);
+    border-top: 4px var(--Orange) solid;
+    border-radius: .4rem;
+    padding-left: 2rem;   
+}
+.calculator-card{
+    box-shadow: 0px 4px 8px 0 rgba(0, 0, 0, 0.2);
+    border-top: 4px var(--Blue) solid;
+    border-radius: .4rem;
+    padding-left: 2rem;   
+}
+.card-title{
+    font-family: 'Poppins';
+    font-weight: 500;
+    color: var(--Grey-500);
+    font-size: 20px;
+    margin-top: 2rem;
+}
+.card-description{
+    font-family: 'Poppins';
+    color: var(--Grey-500);
+    font-weight: 200;
+    font-size: 13px;
+    margin-top: .2rem;
+}
+
+.supervisor-card, .builder-card, .karma-card, .calculator-card{
+    width: auto;
+    height: 250px;
+}
+
+@media  screen and (max-width: 800px){
+    .layout-grid{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .supervisor-card, .builder-card, .karma-card, .calculator-card{
+       max-width: 500px;
+    }
+    .calculator-card{
+        margin-bottom: 3rem;
+    }
+    img{
+        margin-left: 25em;
+    }
+    header{
+        text-align: center;
+    }
+}
+@media screen and (max-width: 480px) {
+  .layout-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .supervisor-card, .builder-card, .karma-card, .calculator-card {
+    width: 100%;
+    max-width: 90vw;
+  }
+
+  .calculator-card {
+    margin-bottom: 2rem;
+  }
+
+  img {
+    margin-left: 15em;
+    display: block;
+    
+  }
+
+  header {
+    text-align: center;
+    padding-inline: 1rem;
+  }
+}
